@@ -1,0 +1,32 @@
+{
+  "name": "obsidian-encrypted-github-backup-cli",
+  "version": "0.3.0",
+  "description": "Offline CLI to verify and restore Obsidian vaults backed up with Encrypted GitHub Backup.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "./dist/index.js",
+  "bin": {
+    "oegb": "./dist/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alexboden/obsidian-encrypted-github-backup-cli.git"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@noble/hashes": "^1.8.0",
+    "fflate": "^0.8.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.3"
+  }
+}
