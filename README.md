@@ -1,6 +1,6 @@
 # Encrypted GitHub Backup CLI (`oegb`)
 
-Standalone, offline terminal recovery tool for vaults encrypted by the [Encrypted GitHub Backup](https://github.com/alexboden/obsidian-encrypted-github-backup) Obsidian plugin.
+Standalone, offline terminal recovery tool for vaults encrypted by the [Encrypted GitHub Backup](https://community.obsidian.md/plugins/encrypted-github-backup) Obsidian plugin ([source](https://github.com/alexboden/obsidian-encrypted-github-backup)).
 
 For browser-based decryption, use **[obsidian-backup.alexboden.ca](https://obsidian-backup.alexboden.ca)**.
 
